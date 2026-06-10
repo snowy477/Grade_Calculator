@@ -1,0 +1,10 @@
+STUDENT GRADE REPORT
+==================================================
+Tauzeeh | Average: 83.00 | Grade: B | Comment: Very Good
+Kamini | Average: 53.67 | Grade: F | Comment: Fail
+Ipshita | Average: 53.33 | Grade: F | Comment: Fail
+Angel | Average: 70.00 | Grade: C | Comment: Good
+
+Class Average: 65.00
+Highest Score: 83.00
+Lowest Score: 53.33
